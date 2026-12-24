@@ -2,7 +2,7 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sspillo1/the-finance-nerd/blob/main/factor-model/factor_model.ipynb)
 
-Splits Apple's daily returns into market, size and value with a Fama-French three-factor regression.
+Shows how the Fama-French factors are built, rebuilds the size and value factors from their six building-block portfolios, then uses them to explain Apple's daily returns and the risk of a five-stock portfolio.
 
 **Article:** https://thefinancenerd.co.uk/2025/07/10/how-to-build-a-factor-model-in-python/
 
@@ -28,6 +28,10 @@ Apple, 2020 to 2022, 755 trading days:
 | Value (HML) | -0.38 |
 
 R-squared is 0.742.
+
+- The rebuilt size and value factors match the published ones to within 0.01 percentage points on all 26,360 days from July 1926 to October 2026.
+- Adding profitability, investment and momentum raises adjusted R-squared from 0.741 to 0.800 and moves the value beta from -0.38 to -0.79.
+- For five large tech stocks in equal weights, the three factors account for 83% of the variance.
 
 Your figures may differ slightly if the source data is revised.
 
