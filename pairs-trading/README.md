@@ -4,7 +4,7 @@
 
 Builds a pairs trade on Coca-Cola and PepsiCo, checks how often cointegration survives into the next year, then tests the classic distance strategy on 28 Dow stocks from 2010 to 2025.
 
-**Article:** on [The Finance Nerd](https://thefinancenerd.co.uk/)
+**Article:** [Pairs Trading in Python: Does a Good Pair Stay a Good Pair?](https://thefinancenerd.co.uk/2026/12/24/pairs-trading-in-python-does-a-good-pair-stay-a-good-pair/)
 
 ## Run it
 
